@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom | Defy Gravity. Discover Beyond.</title>
+    <meta name="description" content="Experience the future of luxury travel with TravelBloom. Floating resorts, sky cities, and zero-gravity adventures await.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="header">
+        <a href="#" class="logo">TRAVEL<span>BLOOM</span></a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#experiences">Experiences</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#booking" class="btn btn-primary" style="padding: 10px 20px;">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>DEFY GRAVITY.<br>DISCOVER BEYOND.</h1>
+            <p>Elevate your journey to new heights with TravelBloom's futuristic sky retreats and orbital escapes.</p>
+            <div class="hero-btns">
+                <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations">
+        <h2 class="reveal">Elite Destinations</h2>
+        <p class="reveal" style="color: var(--text-dim); max-width: 600px;">Curated locations across the stratosphere and beyond, designed for those who seek the extraordinary.</p>
+        
+        <div class="grid">
+            <div class="card glass reveal">
+                <img src="space_resort.png" alt="Space Resort" class="card-img">
+                <div class="card-content">
+                    <h3>Aetheris Space Resort</h3>
+                    <p>Luxurious orbital living with 360° views of Earth and the stars.</p>
+                    <a href="#" class="neon-text">Learn More →</a>
+                </div>
+            </div>
+            <div class="card glass reveal">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1000" alt="Sky City" class="card-img">
+                <div class="card-content">
+                    <h3>Neo-Tokyo Sky City</h3>
+                    <p>A vertical metropolis floating above the clouds, blending tech and tradition.</p>
+                    <a href="#" class="neon-text">Learn More →</a>
+                </div>
+            </div>
+            <div class="card glass reveal">
+                <img src="https://images.unsplash.com/photo-1614728263952-84ea206f25ab?q=80&w=1000" alt="Floating Island" class="card-img">
+                <div class="card-content">
+                    <h3>Nova Floating Archipelago</h3>
+                    <p>Bioluminescent islands suspended by magnetic levitation.</p>
+                    <a href="#" class="neon-text">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiences">
+        <h2 class="reveal" style="text-align: center; margin-bottom: 50px;">Unrivaled Experiences</h2>
+        
+        <div class="exp-item reveal">
+            <div class="exp-text">
+                <h3 class="neon-text">Zero-Gravity Dining</h3>
+                <p>Savor Michelin-starred cuisine in a frictionless environment, where every dish is a work of art and gravity is optional.</p>
+            </div>
+            <div class="exp-image glass">
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=1000" alt="Dining" style="width:100%; height:300px; object-fit:cover;">
+            </div>
+        </div>
+
+        <div class="exp-item reveal">
+            <div class="exp-text">
+                <h3 class="neon-text">Orbital Cruises</h3>
+                <p>Voyage around the Moon in silent, solar-powered luxury cruisers equipped with state-of-the-art observation decks.</p>
+            </div>
+            <div class="exp-image glass">
+                <img src="https://images.unsplash.com/photo-1454789548928-9efd52dc4031?q=80&w=1000" alt="Cruises" style="width:100%; height:300px; object-fit:cover;">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="glass" style="margin: 50px 10%; min-height: auto; padding: 60px;">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <h2 class="reveal">The Future of Travel</h2>
+            <p class="reveal" style="font-size: 1.1rem; margin-top: 20px;">Founded in 2042, TravelBloom was born from a vision to break the shackles of gravity. We don't just sell trips; we provide transcendence. Our missions combine cutting-edge aerospace engineering with the pinnacle of luxury hospitality.</p>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2 class="reveal" style="text-align: center;">Start Your Journey</h2>
+        <div class="booking-form glass reveal">
+            <form id="contactForm">
+                <div class="input-group">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="Commander John Doe" required>
+                </div>
+                <div class="input-group">
+                    <label>Destination</label>
+                    <select>
+                        <option>Aetheris Space Resort</option>
+                        <option>Neo-Tokyo Sky City</option>
+                        <option>Nova Floating Archipelago</option>
+                        <option>Lunar Outpost Delta</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label>Preferred Launch Date</label>
+                    <input type="date">
+                </div>
+                <div class="input-group">
+                    <label>Additional Requests</label>
+                    <textarea rows="4" placeholder="Mention any zero-G dietary needs or custom flight paths..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; border: none; cursor: pointer;">Initiate Launch Sequence</button>
+            </form>
+        </div>
+    </section>
+
+    <footer style="padding: 50px 10%; text-align: center; color: var(--text-dim); border-top: 1px solid var(--glass-border);">
+        <p>&copy; 2026 TravelBloom Interstellar. All rights reserved.</p>
+        <div style="margin-top: 20px;">
+            <a href="#" class="neon-text" style="margin: 0 10px; text-decoration: none;">Instagram</a>
+            <a href="#" class="neon-text" style="margin: 0 10px; text-decoration: none;">Twitter (X)</a>
+            <a href="#" class="neon-text" style="margin: 0 10px; text-decoration: none;">Nexus Net</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+// --- SERVER CODE ---
+const jwt = require('jsonwebtoken');
+
+const secret = process.env.CHATBOT_IDENTITY_SECRET; // Your chatbase secret key (should be stored as a secret not in the code)
+
+const user = await getSignedInUser(); // Get the current user signed in to your site
+
+const token = jwt.sign(
+    { 
+        user_id: user.id, // Your user's id
+        email: user.email, // User's email
+        stripe_accounts: user.stripe_accounts, // User's stripe accounts for stripe integration
+        // ... other custom attributes
+    }, 
+    secret, 
+    { expiresIn: '1h' }
+);
+
+// --- CLIENT CODE ---
+const token = await getUserToken(); // Get the token from your server
+window.chatbase('identify', { token }); // identify the user with Chatbase
+// --- SERVER CODE ---
+const jwt = require('jsonwebtoken');
+
+const secret = process.env.CHATBOT_IDENTITY_SECRET; // Your chatbase secret key (should be stored as a secret not in the code)
+
+const user = await getSignedInUser(); // Get the current user signed in to your site
+
+const token = jwt.sign(
+    { 
+        user_id: user.id, // Your user's id
+        email: user.email, // User's email
+        stripe_accounts: user.stripe_accounts, // User's stripe accounts for stripe integration
+        // ... other custom attributes
+    }, 
+    secret, 
+    { expiresIn: '1h' }
+);
+
+// --- CLIENT CODE ---
+const token = await getUserToken(); // Get the token from your server
+window.chatbase('identify', { token }); // identify the user with Chatbase
+// --- SERVER CODE ---
+const jwt = require('jsonwebtoken');
+
+const secret = process.env.CHATBOT_IDENTITY_SECRET; // Your chatbase secret key (should be stored as a secret not in the code)
+
+const user = await getSignedInUser(); // Get the current user signed in to your site
+
+const token = jwt.sign(
+    { 
+        user_id: user.id, // Your user's id
+        email: user.email, // User's email
+        stripe_accounts: user.stripe_accounts, // User's stripe accounts for stripe integration
+        // ... other custom attributes
+    }, 
+    secret, 
+    { expiresIn: '1h' }
+);
+
+// --- CLIENT CODE ---
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="mQ32YBRs91L7rjdrk1eTV";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+</body>
+</html>
